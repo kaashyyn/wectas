@@ -1,6 +1,6 @@
-# Wectas: мониторинг источников 2026-12-07
+# Wectas: мониторинг источников 2026-12-14
 
-Проверка: 2026-12-07T16:31:37.620Z. Хешируется нормализованный текст страницы, включая возможные изменения меню. Это сигнал для ручного разбора, а не подтверждение новых фактов, законов или функций конкурента. Недоступный источник не считается неизменившимся.
+Проверка: 2026-12-14T21:52:16.333Z. Хешируется нормализованный текст страницы, включая возможные изменения меню. Это сигнал для ручного разбора, а не подтверждение новых фактов, законов или функций конкурента. Недоступный источник не считается неизменившимся.
 
 | Источник | Состояние | Результат |
 | --- | --- | --- |
@@ -9,7 +9,7 @@
 | [OriginTrail](https://origintrail.io/) | unchanged | HTTP 200 |
 | [GS1 EPCIS](https://ref.gs1.org/standards/epcis/archive) | unchanged | HTTP 200 |
 | [Минздрав: Naqty Onim](https://www.gov.kz/memleket/entities/dsm/press/news/details/1004753?lang=ru) | changed | HTTP 200 |
-| [Еврокомиссия: ESPR](https://environment.ec.europa.eu/strategy/circular-economy/ecodesign-sustainable-products-regulation_en) | error | HTTP 429 |
+| [Еврокомиссия: ESPR](https://environment.ec.europa.eu/strategy/circular-economy/ecodesign-sustainable-products-regulation_en) | unchanged | HTTP 200 |
 
 ## Следующая итерация
 
